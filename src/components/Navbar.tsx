@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { ArrowRight, Menu, X } from "lucide-react";
 import Logo from "./Logo";
-import ThemeToggle from "./ThemeToggle";
+
 
 const links = [
   { label: "Products", href: "#products" },
@@ -52,7 +52,7 @@ export default function Navbar() {
         <a
           href="#top"
           className="flex items-center rounded-xl px-2 py-1.5 transition-colors dark:bg-white"
-          aria-label="v-one1 Technologies home"
+          aria-label="V-One1 Technologies home"
         >
           <Logo className="h-9 w-auto" />
         </a>
@@ -71,7 +71,6 @@ export default function Navbar() {
         </ul>
 
         <div className="hidden items-center gap-2 lg:flex">
-          <ThemeToggle />
           <a
             href="#cta"
             className="group inline-flex items-center gap-1.5 rounded-full bg-gradient-to-r from-brand-500 to-deep px-4.5 py-2 text-sm font-semibold text-white shadow-md shadow-brand-500/20 transition-all duration-200 hover:shadow-lg hover:shadow-brand-500/30"
@@ -109,7 +108,7 @@ export default function Navbar() {
                 {link.label}
               </a>
             ))}
-            <div className="flex flex-col gap-2 pt-3">
+              <div className="flex flex-col gap-2 pt-3">
               <a
                 href="#cta"
                 onClick={() => setOpen(false)}
@@ -118,10 +117,6 @@ export default function Navbar() {
                 Get Started
                 <ArrowRight className="h-4 w-4" />
               </a>
-              <div className="flex items-center justify-between rounded-xl border border-line px-4 py-3">
-                <span className="text-sm font-medium text-muted">Appearance</span>
-                <ThemeToggle />
-              </div>
             </div>
           </div>
         </div>

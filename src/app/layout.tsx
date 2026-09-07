@@ -9,11 +9,11 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "v-one1 Technologies | One Ecosystem. Limitless Possibilities.",
+  title: "V-One1 Technologies | One Ecosystem. Limitless Possibilities.",
   description:
-    "v-one1 Technologies is building a connected ecosystem of SaaS products that help businesses manage, automate, and grow.",
+    "V-One1 Technologies is building a connected ecosystem of SaaS products that help businesses manage, automate, and grow.",
   keywords: [
-    "v-one1 Technologies",
+    "V-One1 Technologies",
     "SaaS ecosystem",
     "business software",
     "connected applications",
@@ -25,21 +25,19 @@ export const metadata: Metadata = {
     "business AI",
   ],
   openGraph: {
-    title: "v-one1 Technologies | One Ecosystem. Limitless Possibilities.",
+    title: "V-One1 Technologies | One Ecosystem. Limitless Possibilities.",
     description:
-      "v-one1 Technologies is building a connected ecosystem of SaaS products that help businesses manage, automate, and grow.",
+      "V-One1 Technologies is building a connected ecosystem of SaaS products that help businesses manage, automate, and grow.",
     type: "website",
-    siteName: "v-one1 Technologies",
+    siteName: "V-One1 Technologies",
   },
   twitter: {
     card: "summary_large_image",
-    title: "v-one1 Technologies | One Ecosystem. Limitless Possibilities.",
+    title: "V-One1 Technologies | One Ecosystem. Limitless Possibilities.",
     description:
-      "v-one1 Technologies is building a connected ecosystem of SaaS products that help businesses manage, automate, and grow.",
+      "V-One1 Technologies is building a connected ecosystem of SaaS products that help businesses manage, automate, and grow.",
   },
 };
-
-const themeBoot = `(function(){try{var t=localStorage.getItem("vthn-theme");if(t!=="light"&&t!=="dark"){t=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"dark"}document.documentElement.dataset.theme=t}catch(e){}})();`;
 
 export default function RootLayout({
   children,
@@ -47,10 +45,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={inter.variable} suppressHydrationWarning>
-      <head>
-        <script dangerouslySetInnerHTML={{ __html: themeBoot }} />
-      </head>
+    <html lang="en" data-theme="dark" className={inter.variable}>
       <body>{children}</body>
     </html>
   );

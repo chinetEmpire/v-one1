@@ -6,19 +6,27 @@
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system,
     "Segoe UI", sans-serif;
 
-  --color-brand-50: #eef8ff;
-  --color-brand-100: #d9efff;
-  --color-brand-200: #bce4fd;
-  --color-brand-300: #8ed4fc;
-  --color-brand-400: #58bdf9;
-  --color-brand-500: #0299f7;
-  --color-brand-600: #017de0;
-  --color-brand-700: #0563b6;
-  --color-brand-800: #0b5493;
-  --color-brand-900: #124878;
+  --color-brand-50: #e8f6fb;
+  --color-brand-100: #c5eaf5;
+  --color-brand-200: #9edcf0;
+  --color-brand-300: #6bc9e8;
+  --color-brand-400: #3eb5de;
+  --color-brand-500: #1F98CA;
+  --color-brand-600: #1a82ad;
+  --color-brand-700: #156b8e;
+  --color-brand-800: #115772;
+  --color-brand-900: #0d4559;
 
-  --color-deep: #121ad8;
-  --color-deep-dark: #0c12a4;
+  --color-deep: #25A7E4;
+  --color-deep-dark: #1a7fb8;
+
+  --color-yellow: #DDA828;
+  --color-yellow-light: #e6be5a;
+  --color-yellow-dark: #c4951f;
+
+  --color-red: #CF262C;
+  --color-red-light: #e04e53;
+  --color-red-dark: #a81e23;
 
   --color-ink-950: #05091a;
   --color-ink-900: #070c1c;
@@ -27,7 +35,7 @@
 
   --shadow-card: 0 1px 2px rgb(7 12 28 / 0.05), 0 10px 28px -10px rgb(7 12 28 / 0.1);
   --shadow-lift: 0 2px 6px rgb(7 12 28 / 0.06), 0 24px 48px -16px rgb(7 12 28 / 0.2);
-  --shadow-glow: 0 0 0 1px rgb(2 153 247 / 0.25), 0 12px 48px -8px rgb(18 26 216 / 0.45);
+  --shadow-glow: 0 0 0 1px rgb(31 152 202 / 0.25), 0 12px 48px -8px rgb(37 167 228 / 0.45);
 
   --animate-float: float 7s ease-in-out infinite alternate;
   --animate-pulse-dot: pulse-dot 2.2s ease-in-out infinite;
@@ -97,22 +105,6 @@
 }
 
 :root {
-  --bg-page: #ffffff;
-  --bg-subtle: #f8fafc;
-  --bg-card: #ffffff;
-  --bg-chip: #f1f5f9;
-  --line: rgb(7 12 28 / 0.1);
-  --line-soft: rgb(7 12 28 / 0.06);
-  --line-strong: rgb(7 12 28 / 0.22);
-  --heading: #0f172a;
-  --body: #475569;
-  --muted: #64748b;
-  --faint: #94a3b8;
-  --ghost: #cbd5e1;
-  --grid-line: rgb(7 12 28 / 0.045);
-}
-
-[data-theme="dark"] {
   color-scheme: dark;
   --bg-page: #05091a;
   --bg-subtle: #0a101f;
@@ -146,7 +138,7 @@
 
 html {
   scroll-behavior: smooth;
-  color-scheme: light;
+  color-scheme: dark;
 }
 
 body {
@@ -156,7 +148,7 @@ body {
 }
 
 ::selection {
-  background: rgb(2 153 247 / 0.25);
+  background: rgb(31 152 202 / 0.25);
   color: var(--heading);
 }
 
@@ -174,10 +166,6 @@ body {
   font-weight: 600;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--color-brand-600);
-}
-
-[data-theme="dark"] .eyebrow {
   color: var(--color-brand-400);
 }
 
