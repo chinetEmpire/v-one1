@@ -9,11 +9,11 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "V-One1 Technologies | One Ecosystem. Limitless Possibilities.",
+  title: "V1 Technologies | One Ecosystem. Limitless Possibilities.",
   description:
-    "V-One1 Technologies is building a connected ecosystem of SaaS products that help businesses manage, automate, and grow.",
+    "V1 Technologies is building a connected ecosystem of SaaS products that help businesses manage, automate, and grow.",
   keywords: [
-    "V-One1 Technologies",
+    "V1 Technologies",
     "SaaS ecosystem",
     "business software",
     "connected applications",
@@ -25,17 +25,17 @@ export const metadata: Metadata = {
     "business AI",
   ],
   openGraph: {
-    title: "V-One1 Technologies | One Ecosystem. Limitless Possibilities.",
+    title: "V1 Technologies | One Ecosystem. Limitless Possibilities.",
     description:
-      "V-One1 Technologies is building a connected ecosystem of SaaS products that help businesses manage, automate, and grow.",
+      "V1 Technologies is building a connected ecosystem of SaaS products that help businesses manage, automate, and grow.",
     type: "website",
-    siteName: "V-One1 Technologies",
+    siteName: "V1 Technologies",
   },
   twitter: {
     card: "summary_large_image",
-    title: "V-One1 Technologies | One Ecosystem. Limitless Possibilities.",
+    title: "V1 Technologies | One Ecosystem. Limitless Possibilities.",
     description:
-      "V-One1 Technologies is building a connected ecosystem of SaaS products that help businesses manage, automate, and grow.",
+      "V1 Technologies is building a connected ecosystem of SaaS products that help businesses manage, automate, and grow.",
   },
 };
 

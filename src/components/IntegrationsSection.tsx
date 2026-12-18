@@ -35,18 +35,18 @@ export default function IntegrationsSection() {
           </Reveal>
           <Reveal delay={80}>
             <h2 className="mt-4 text-4xl font-bold tracking-tight text-heading sm:text-[44px] sm:leading-tight">
-              Your Tools. Connected.
+              <span className="text-yellow">Your Tools. Connected.</span>
             </h2>
           </Reveal>
           <Reveal delay={160}>
             <div className="mt-6 space-y-4 text-lg leading-relaxed text-body">
               <p>
                 Your business already uses different tools and services.
-                v-one1 is designed to fit into your existing technology
+                V1 is designed to fit into your existing technology
                 environment.
               </p>
               <p>
-                Connect v-one1 applications with the platforms your
+                Connect V1 applications with the platforms your
                 business already relies on through integrations and APIs.
               </p>
             </div>

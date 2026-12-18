@@ -59,7 +59,7 @@ export default function SecuritySection() {
           <Reveal delay={80}>
             <h2 className="mt-4 text-4xl font-bold tracking-tight text-heading sm:text-[44px] sm:leading-tight">
               Your Business. Your Data.
-              <br className="hidden sm:block" /> Our Responsibility.
+              <br className="hidden sm:block" /> <span className="text-yellow">Our Responsibility.</span>
             </h2>
           </Reveal>
           <Reveal delay={160}>
@@ -69,7 +69,7 @@ export default function SecuritySection() {
                 privacy, and reliability at its foundation.
               </p>
               <p>
-                v-one1 products are being designed with modern security
+                V1 products are being designed with modern security
                 practices, access controls, data protection, and scalable
                 infrastructure to help keep your business information secure.
               </p>

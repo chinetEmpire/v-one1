@@ -56,7 +56,7 @@ export default function PlatformVisual() {
     <div
       className="relative mx-auto max-w-4xl"
       role="img"
-      aria-label="Diagram of the v-one1 platform connecting shared services to business products"
+      aria-label="Diagram of the V1 platform connecting shared services to business products"
     >
       <div className="flex flex-wrap items-center justify-center gap-2.5">
         {products.map(({ label, Icon }) => (
@@ -78,7 +78,7 @@ export default function PlatformVisual() {
             <Logo className="h-8 w-auto" />
           </span>
           <p className="text-sm font-bold tracking-[0.3em] text-white">
-            V-ONE1 PLATFORM
+            V1 PLATFORM
           </p>
           <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-brand-300">
             Shared Identity · Data · Services
@@ -111,7 +111,7 @@ export default function PlatformVisual() {
       </div>
 
       <p className="mt-8 text-center text-xs text-slate-500">
-        One platform layer beneath every v-one1 product.
+        One platform layer beneath every V1 product.
       </p>
     </div>
   );

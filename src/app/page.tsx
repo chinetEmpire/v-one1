@@ -5,7 +5,7 @@ import VisionIntro from "@/components/VisionIntro";
 import ProductGrid from "@/components/ProductGrid";
 import PlatformSection from "@/components/PlatformSection";
 import SolutionsSection from "@/components/SolutionsSection";
-import WhyVethancon from "@/components/WhyVethancon";
+import WhyV1 from "@/components/WhyV1";
 import AISection from "@/components/AISection";
 import IntegrationsSection from "@/components/IntegrationsSection";
 import SecuritySection from "@/components/SecuritySection";
@@ -25,7 +25,7 @@ export default function Home() {
         <ProductGrid />
         <PlatformSection />
         <SolutionsSection />
-        <WhyVethancon />
+        <WhyV1 />
         <AISection />
         <IntegrationsSection />
         <SecuritySection />

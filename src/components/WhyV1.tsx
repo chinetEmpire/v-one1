@@ -28,17 +28,17 @@ const pillars: { title: string; description: string; Icon: LucideIcon }[] = [
   },
 ];
 
-export default function WhyVethancon() {
+export default function WhyV1() {
   return (
     <section className="bg-subtle py-24 lg:py-32">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-3xl text-center">
           <Reveal>
-            <p className="eyebrow justify-center">Why v-one1</p>
+            <p className="eyebrow justify-center">Why V1</p>
           </Reveal>
           <Reveal delay={80}>
             <h2 className="mt-4 text-4xl font-bold tracking-tight text-heading sm:text-[44px] sm:leading-tight">
-              Technology That Works Together.
+              <span className="text-yellow">Technology That Works Together.</span>
             </h2>
           </Reveal>
         </div>

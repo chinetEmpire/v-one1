@@ -20,42 +20,42 @@ type Product = {
 
 const products: Product[] = [
   {
-    name: "v-one1 HR",
+    name: "V1 HR",
     tagline: "Employee management, simplified.",
     description:
       "Manage employees, teams, attendance, leave, performance, and HR operations from one platform.",
     Icon: Users,
   },
   {
-    name: "v-one1 CRM",
+    name: "V1 CRM",
     tagline: "Build stronger customer relationships.",
     description:
       "Manage leads, customers, sales opportunities, and customer interactions.",
     Icon: HeartHandshake,
   },
   {
-    name: "v-one1 EMS",
+    name: "V1 EMS",
     tagline: "Powering better events.",
     description:
       "Plan, manage, promote, and deliver events and exhibitions with a connected event management platform.",
     Icon: CalendarDays,
   },
   {
-    name: "v-one1 Collab",
+    name: "V1 Collab",
     tagline: "Meetings that move work forward.",
     description:
       "Schedule, host, and manage business meetings and team collaboration in one connected workspace.",
     Icon: Video,
   },
   {
-    name: "v-one1 Books",
+    name: "V1 Books",
     tagline: "Accounting made effortless.",
     description:
       "Manage invoices, expenses, and business finances with simple, connected accounting tools.",
     Icon: BookOpen,
   },
   {
-    name: "v-one1 AI",
+    name: "V1 AI",
     tagline: "Intelligence across your business.",
     description:
       "Use AI and automation to reduce repetitive work, discover insights, and make better decisions.",
@@ -83,7 +83,7 @@ export default function ProductGrid() {
           <Reveal delay={80}>
             <h2 className="mt-4 text-4xl font-bold tracking-tight text-heading sm:text-[44px] sm:leading-tight">
               Everything Your Business Needs.
-              <br className="hidden sm:block" /> In One Ecosystem.
+              <br className="hidden sm:block" /> <span className="text-yellow">In One Ecosystem.</span>
             </h2>
           </Reveal>
           <Reveal delay={160}>
@@ -138,7 +138,7 @@ export default function ProductGrid() {
                 More coming soon.
               </h3>
               <p className="mt-2 max-w-xs text-sm leading-relaxed text-body">
-                We&apos;re continuously expanding the v-one1 ecosystem with
+                We&apos;re continuously expanding the V1 ecosystem with
                 new solutions designed around the evolving needs of modern
                 businesses.
               </p>

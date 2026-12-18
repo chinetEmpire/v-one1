@@ -65,17 +65,17 @@ export default function DeveloperSection() {
           </Reveal>
           <Reveal delay={80}>
             <h2 className="mt-4 text-4xl font-bold tracking-tight text-heading sm:text-[44px] sm:leading-tight">
-              Build on v-one1.
+              <span className="text-yellow">Build on V1.</span>
             </h2>
           </Reveal>
           <Reveal delay={160}>
             <p className="mt-6 max-w-lg text-lg leading-relaxed text-body">
-              Extend your business ecosystem with v-one1 APIs and
+              Extend your business ecosystem with V1 APIs and
               integrations.
             </p>
             <p className="mt-4 max-w-lg text-lg leading-relaxed text-body">
               Connect applications, automate workflows, synchronize data, and
-              build custom solutions on top of the v-one1 platform.
+              build custom solutions on top of the V1 platform.
             </p>
           </Reveal>
           <Reveal delay={240}>
@@ -104,11 +104,11 @@ export default function DeveloperSection() {
             <div className="relative overflow-hidden rounded-2xl border border-line-strong bg-ink-900 shadow-lift">
               <div className="flex items-center justify-between border-b border-white/[0.07] px-5 py-3">
                 <div className="flex items-center gap-2" aria-hidden="true">
-                  <span className="h-2.5 w-2.5 rounded-full bg-[#ff5f57]/80" />
-                  <span className="h-2.5 w-2.5 rounded-full bg-[#febc2e]/80" />
+                  <span className="h-2.5 w-2.5 rounded-full bg-[#CF262C]/80" />
+                  <span className="h-2.5 w-2.5 rounded-full bg-[#DDA828]/80" />
                   <span className="h-2.5 w-2.5 rounded-full bg-[#28c840]/80" />
                 </div>
-                <p className="text-xs font-medium text-slate-500">v-one1-api</p>
+                <p className="text-xs font-medium text-slate-500">V1-api</p>
               </div>
               <pre className="overflow-x-auto p-5 text-[13px] leading-7 sm:p-6">
                 <code aria-label="Example API request preview">

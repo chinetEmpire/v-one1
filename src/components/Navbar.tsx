@@ -52,7 +52,7 @@ export default function Navbar() {
         <a
           href="#top"
           className="flex items-center rounded-xl px-2 py-1.5 transition-colors dark:bg-white"
-          aria-label="V-One1 Technologies home"
+          aria-label="V1 Technologies home"
         >
           <Logo className="h-9 w-auto" />
         </a>

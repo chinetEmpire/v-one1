@@ -42,7 +42,7 @@ export default function SolutionsSection() {
           </Reveal>
           <Reveal delay={80}>
             <h2 className="mt-4 text-4xl font-bold tracking-tight text-heading sm:text-[44px] sm:leading-tight">
-              Built Around the Way Businesses Work.
+              <span className="text-yellow">Built Around the Way Businesses Work.</span>
             </h2>
           </Reveal>
           <Reveal delay={160}>
@@ -52,7 +52,7 @@ export default function SolutionsSection() {
                 force you into a rigid way of working.
               </p>
               <p>
-                v-one1 is building flexible, scalable solutions that adapt
+                V1 is building flexible, scalable solutions that adapt
                 to different teams, industries, and business models.
               </p>
             </div>

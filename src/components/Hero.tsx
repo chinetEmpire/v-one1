@@ -4,10 +4,10 @@ import Reveal from "./Reveal";
 
 export default function Hero() {
   return (
-    <section id="top" className="relative overflow-hidden">
+    <section id="top" className="relative overflow-hidden bg-gradient-to-b from-brand-500/5 via-transparent to-transparent">
       <div className="bg-grid absolute inset-0 [mask-image:radial-gradient(ellipse_75%_65%_at_50%_35%,black_30%,transparent_75%)]" />
-      <div className="absolute -top-32 left-1/2 h-[480px] w-[820px] -translate-x-1/2 rounded-full bg-brand-500/10 blur-3xl animate-glow-pulse" />
-      <div className="absolute -right-40 top-40 h-[380px] w-[380px] rounded-full bg-deep/10 blur-3xl" />
+      <div className="absolute -top-32 left-1/2 h-[480px] w-[820px] -translate-x-1/2 rounded-full bg-brand-500/15 blur-3xl animate-glow-pulse" />
+      <div className="absolute -right-40 top-40 h-[380px] w-[380px] rounded-full bg-deep/15 blur-3xl" />
 
       <div className="relative mx-auto grid max-w-7xl items-center gap-16 px-4 pb-20 pt-16 sm:px-6 lg:grid-cols-12 lg:gap-10 lg:px-8 lg:pb-28 lg:pt-24">
         <div className="lg:col-span-6 xl:col-span-5">
@@ -22,7 +22,7 @@ export default function Hero() {
             <h1 className="mt-7 text-5xl font-bold leading-[1.04] tracking-tight text-heading sm:text-6xl xl:text-[72px]">
               One Ecosystem.
               <br />
-              <span className="bg-gradient-to-r from-brand-500 via-brand-600 to-deep bg-clip-text text-transparent">
+              <span className="text-deep">
                 Limitless Possibilities.
               </span>
             </h1>
@@ -30,7 +30,7 @@ export default function Hero() {
 
           <Reveal delay={160}>
             <p className="mt-7 max-w-xl text-lg leading-relaxed text-body">
-              v-one1 Technologies is building a new generation of connected
+              V1 Technologies is building a new generation of connected
               SaaS products that help businesses manage, automate, and grow —
               all within one intelligent ecosystem.
             </p>

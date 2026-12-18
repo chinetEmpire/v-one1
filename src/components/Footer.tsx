@@ -16,7 +16,7 @@ const columns: { heading: string; links: { label: string; href: string }[] }[] =
   {
     heading: "Platform",
     links: [
-      { label: "v-one1 Platform", href: "#platform" },
+      { label: "V1 Platform", href: "#platform" },
       { label: "Integrations", href: "#integrations" },
       { label: "Security", href: "#security" },
       { label: "API", href: "#developers" },
@@ -59,7 +59,7 @@ export default function Footer() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">
-            <a href="#top" className="inline-flex items-center rounded-xl bg-white px-3.5 py-2" aria-label="v-one1 Technologies home">
+            <a href="#top" className="inline-flex items-center rounded-xl bg-white px-3.5 py-2" aria-label="V1 Technologies home">
               <Logo className="h-8 w-auto" />
             </a>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-slate-500">
@@ -98,7 +98,7 @@ export default function Footer() {
 
         <div className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-8 sm:flex-row">
           <p className="text-xs text-slate-600">
-            © 2026 v-one1 Technologies. All rights reserved.
+            © 2026 V1 Technologies. All rights reserved.
           </p>
           <p className="text-xs font-medium tracking-wide text-slate-600">
             One Ecosystem. Limitless Possibilities.

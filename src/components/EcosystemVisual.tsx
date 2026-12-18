@@ -33,7 +33,7 @@ export default function EcosystemVisual() {
     <div
       className="relative mx-auto aspect-square w-full max-w-[580px]"
       role="img"
-      aria-label="Illustration of the v-one1 ecosystem: connected products around one central platform"
+      aria-label="Illustration of the V1 ecosystem: connected products around one central platform"
     >
       <svg
         viewBox="0 0 600 600"
@@ -45,7 +45,7 @@ export default function EcosystemVisual() {
         <circle cx="300" cy="300" r="196" stroke="var(--grid-line)" strokeWidth="1" />
         {nodes.map((n) => (
           <g key={n.label}>
-            <path d={`M300 300 Q ${n.cx} ${n.cy} ${n.x} ${n.y}`} stroke="rgb(2 153 247 / 0.16)" strokeWidth="1.25" />
+            <path d={`M300 300 Q ${n.cx} ${n.cy} ${n.x} ${n.y}`} stroke="rgb(31 152 202 / 0.16)" strokeWidth="1.25" />
             <path
               d={`M300 300 Q ${n.cx} ${n.cy} ${n.x} ${n.y}`}
               stroke="url(#vthn-line-g)"
@@ -58,13 +58,13 @@ export default function EcosystemVisual() {
         ))}
         <defs>
           <linearGradient id="vthn-line-g" x1="0" y1="0" x2="600" y2="600" gradientUnits="userSpaceOnUse">
-            <stop stopColor="#0299f7" />
-            <stop offset="1" stopColor="#121ad8" />
+            <stop stopColor="#1F98CA" />
+            <stop offset="1" stopColor="#25A7E4" />
           </linearGradient>
           <radialGradient id="vthn-halo-g">
-            <stop offset="0%" stopColor="#0299f7" stopOpacity="0.22" />
-            <stop offset="60%" stopColor="#121ad8" stopOpacity="0.08" />
-            <stop offset="100%" stopColor="#121ad8" stopOpacity="0" />
+            <stop offset="0%" stopColor="#1F98CA" stopOpacity="0.22" />
+            <stop offset="60%" stopColor="#25A7E4" stopOpacity="0.08" />
+            <stop offset="100%" stopColor="#25A7E4" stopOpacity="0" />
           </radialGradient>
         </defs>
         <circle cx="300" cy="300" r="150" fill="url(#vthn-halo-g)" className="animate-glow-pulse" />
@@ -74,7 +74,7 @@ export default function EcosystemVisual() {
         <div className="absolute -inset-7 rounded-full border border-brand-500/20 animate-pulse-dot" />
         <div className="absolute -inset-14 rounded-full border border-brand-500/10" />
         <div className="relative flex flex-col items-center gap-2.5 rounded-3xl border border-line bg-card/95 px-7 py-5 shadow-lift backdrop-blur">
-          <Logo className="h-10 w-auto" />
+          <Logo className="h-10 w-auto rounded" />
           <p className="text-[10px] font-semibold uppercase tracking-[0.24em] text-brand-600 dark:text-brand-400">
             Ecosystem Core
           </p>

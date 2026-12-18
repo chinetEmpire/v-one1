@@ -20,7 +20,7 @@ export default function AISection() {
           </Reveal>
           <Reveal delay={80}>
             <h2 className="mt-4 text-4xl font-bold tracking-tight text-white sm:text-[44px] sm:leading-tight">
-              Intelligence Built Into Your Business.
+              <span className="text-white">Intelligence Built Into <span className="text-yellow">Your Business.</span></span>
             </h2>
           </Reveal>
           <Reveal delay={160}>
@@ -31,7 +31,7 @@ export default function AISection() {
                 automate it, and act on it.
               </p>
               <p>
-                v-one1 is integrating intelligent automation and AI across
+                V1 is integrating intelligent automation and AI across
                 its ecosystem to help businesses reduce repetitive work,
                 uncover insights, and make smarter decisions.
               </p>
@@ -43,11 +43,11 @@ export default function AISection() {
                 href="#products"
                 className="group inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-brand-500 to-deep px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-deep/40 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-xl"
               >
-                Discover v-one1 AI
+                Discover V1 AI
                 <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5" />
               </a>
               <span className="text-xs text-slate-500">
-                Concept illustration — part of the v-one1 vision.
+                Concept illustration — part of the V1 vision.
               </span>
             </div>
           </Reveal>
@@ -68,7 +68,7 @@ export default function AISection() {
                 </div>
                 <p className="flex items-center gap-2 text-xs font-medium text-slate-300">
                   <Sparkles className="h-3.5 w-3.5 text-brand-400" />
-                   v-one1 AI
+                   V1 AI
                 </p>
                 <span className="rounded-full border border-brand-500/30 bg-brand-500/10 px-2 py-0.5 text-[9px] font-bold uppercase tracking-widest text-brand-300">
                   Vision

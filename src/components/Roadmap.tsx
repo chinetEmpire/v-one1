@@ -29,7 +29,7 @@ export default function Roadmap() {
           </Reveal>
           <Reveal delay={80}>
             <h2 className="mt-4 text-4xl font-bold tracking-tight text-heading sm:text-[44px] sm:leading-tight">
-              The v-one1 Ecosystem Is Growing.
+              <span className="text-yellow">The V1 Ecosystem Is Growing.</span>
             </h2>
           </Reveal>
         </div>

@@ -26,12 +26,12 @@ export default function VisionIntro() {
         <div className="grid items-end gap-10 lg:grid-cols-12">
           <div className="lg:col-span-7">
             <Reveal>
-              <p className="eyebrow">The v-one1 Vision</p>
+              <p className="eyebrow">The V1 Vision</p>
             </Reveal>
             <Reveal delay={80}>
               <h2 className="mt-4 text-4xl font-bold leading-tight tracking-tight text-heading sm:text-[44px]">
                 A Suite of Software.
-                <br className="hidden sm:block" /> One Connected Ecosystem.
+                <br className="hidden sm:block" /> <span className="text-yellow">One Connected Ecosystem.</span>
               </h2>
             </Reveal>
           </div>
@@ -47,7 +47,7 @@ export default function VisionIntro() {
           <div className="space-y-6 text-lg leading-relaxed text-body lg:col-span-6">
             <Reveal>
               <p>
-                v-one1 Technologies is building a growing suite of
+                V1 Technologies is building a growing suite of
                 cloud-based business applications that bring essential tools
                 together in one connected ecosystem.
               </p>
@@ -84,7 +84,7 @@ export default function VisionIntro() {
 
           <Reveal delay={160} className="lg:col-span-6">
             <aside
-              aria-label="Vision of one v-one1 account connecting all products"
+              aria-label="Vision of one V1 account connecting all products"
               className="dark-section relative overflow-hidden rounded-3xl border border-white/10 bg-ink-900 p-8 shadow-lift sm:p-10"
             >
               <div className="bg-grid-dark absolute inset-0 [mask-image:radial-gradient(ellipse_80%_70%_at_50%_20%,black_10%,transparent_75%)]" />
@@ -95,7 +95,7 @@ export default function VisionIntro() {
                   <Fingerprint className="h-5 w-5" />
                 </span>
                 <div>
-                  <p className="text-sm font-semibold text-white">One v-one1 Account</p>
+                  <p className="text-sm font-semibold text-white">One V1 Account</p>
                   <p className="text-xs text-slate-400">Your identity across every product</p>
                 </div>
               </div>

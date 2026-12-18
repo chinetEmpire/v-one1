@@ -11,7 +11,7 @@ import Reveal from "./Reveal";
 const features: { title: string; description: string; Icon: LucideIcon }[] = [
   {
     title: "One Account",
-    description: "Access your v-one1 applications with a single identity.",
+    description: "Access your V1 applications with a single identity.",
     Icon: IdCard,
   },
   {
@@ -51,18 +51,18 @@ export default function PlatformSection() {
           </Reveal>
           <Reveal delay={80}>
             <h2 className="mt-4 text-4xl font-bold tracking-tight text-white sm:text-[44px] sm:leading-tight">
-              More Than Apps. An Ecosystem.
+              More Than Apps. <span className="text-yellow">An Ecosystem.</span>
             </h2>
           </Reveal>
           <Reveal delay={160}>
             <div className="mt-6 space-y-4 text-lg leading-relaxed text-slate-400">
-              <p>v-one1 products are designed to work better together.</p>
+              <p>V1 products are designed to work better together.</p>
               <p>
-                With a unified v-one1 account, businesses can access
+                With a unified V1 account, businesses can access
                 multiple applications without managing disconnected systems,
                 duplicate user accounts, or scattered business data.
               </p>
-              <p>As your business grows, your v-one1 ecosystem grows with you.</p>
+              <p>As your business grows, your V1 ecosystem grows with you.</p>
             </div>
           </Reveal>
         </div>
